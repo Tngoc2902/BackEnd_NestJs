@@ -61,7 +61,6 @@ lib/
 ### 1. Clone project
 
 ```bash
-git clone https://github.com/Arkzero1235/nestjs-clean-architecture-prj.git
 cd nestjs-clean-architecture-prj
 ```
 
@@ -132,5 +131,3 @@ Clean Architecture giúp:
 - [NestJS Clean Architecture Project Example](https://github.com/jbuget/nodejs-clean-architecture-app.git)
 
 ---
-
-> ✨ Tác giả [BuiXuanDung]([https://github.com/your-profile](https://github.com/Arkzero1235))
